@@ -1,0 +1,26 @@
+# Android build files
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+
+# Gradle
+.gradle/
+build/
+local.properties
+gradle.properties
+
+# IDE files
+.idea/
+*.iml
+*.swp
+
+# Keystore
+*.jks
+
+# Captures
+captures/
+
+# Misc
+.DS_Store
